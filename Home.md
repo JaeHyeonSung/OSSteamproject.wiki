@@ -19,10 +19,10 @@ Welcome to the OSSteamproject wiki!
 ### Discord API
 (https://discordpy.readthedocs.io/en/stable/api.html)
 - 디스코드 봇 기초 명령어 제작
-### 날씨 API
+### Weather API
 (https://www.weatherapi.com/)
 - API key 생성 -> 지역 날씨 정보 딕셔너리 제공
-### 현재 시각 소스코드
+### Current Time Source Code
 (https://gist.github.com/m-root/) -> python_time.py
 - 현재 시각 / 날짜 / 요일 출력 기능제작
-### 지도 
+### Map Source code
