@@ -23,6 +23,6 @@ Welcome to the OSSteamproject wiki!
 (https://www.weatherapi.com/)
 - API key 생성 -> 지역 날씨 정보 딕셔너리 제공
 ### 현재 시각 소스코드
-(https://gist.github.com/m-root/python_time.py)
+(https://gist.github.com/m-root/) -> python_time.py
 - 현재 시각 / 날짜 / 요일 출력 기능제작
 ### 지도 
