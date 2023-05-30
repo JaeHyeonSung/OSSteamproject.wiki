@@ -18,7 +18,7 @@ Welcome to the OSSteamproject wiki!
 ## 활용 오픈소스
 ### Discord API
 (https://discordpy.readthedocs.io/en/stable/api.html)
-- 디스코드 봇 기초 명령어 제
+- 디스코드 봇 기초 명령어 제작
 ### 날씨 API
 (https://www.weatherapi.com/)
 - API key 생성 -> 지역 날씨 정보 딕셔너리 제공
